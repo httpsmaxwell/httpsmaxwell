@@ -48,12 +48,3 @@ Gosto de transformar problemas reais em ferramentas práticas — de sistemas co
 | **ConectaDroid** | Espelhamento de Android via Wi-Fi com ADB, scrcpy e Zeroconf | `Python` `Tkinter` `ADB` | [Repo](https://github.com/httpsmaxwell/ConectaDroid) |
 | **Reiniciador de Roteador** | Automação headless para reiniciar roteadores ZTE/Claro | `Python` `Selenium` | [Repo](https://github.com/httpsmaxwell/reiniciador-instantaneo-de-roteador) |
 | **Meu Primeiro Dashboard** | Dashboard de vendas com mapa geográfico e indicadores | `Power BI` `Excel` | [Repo](https://github.com/httpsmaxwell/Meu-Primeiro-Dashboard) |
-
----
-
-### 📊 Estatísticas no GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=httpsmaxwell&show_icons=true&bg_color=0f172a&title_color=34d399&text_color=e2e8f0&icon_color=34d399&border_color=1e293b" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=httpsmaxwell&layout=compact&bg_color=0f172a&title_color=34d399&text_color=e2e8f0&border_color=1e293b" height="165" alt="Top Languages" />
-</p>
