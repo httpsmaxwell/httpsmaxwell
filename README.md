@@ -48,3 +48,7 @@ Gosto de transformar problemas reais em ferramentas práticas — de sistemas co
 | **ConectaDroid** | Espelhamento de Android via Wi-Fi com ADB, scrcpy e Zeroconf | `Python` `Tkinter` `ADB` | [Repo](https://github.com/httpsmaxwell/ConectaDroid) |
 | **Reiniciador de Roteador** | Automação headless para reiniciar roteadores ZTE/Claro | `Python` `Selenium` | [Repo](https://github.com/httpsmaxwell/reiniciador-instantaneo-de-roteador) |
 | **Meu Primeiro Dashboard** | Dashboard de vendas com mapa geográfico e indicadores | `Power BI` `Excel` | [Repo](https://github.com/httpsmaxwell/Meu-Primeiro-Dashboard) |
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=httpsmaxwell&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
