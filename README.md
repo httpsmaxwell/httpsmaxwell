@@ -1,87 +1,49 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1c513c,100:0f2920&height=190&section=header&text=Maxwell%20Oliveira&fontSize=42&fontColor=f6f5ef&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20%C2%B7%20QA%20%C2%B7%20Automa%C3%A7%C3%A3o%20%C2%B7%20Dados&descAlignY=60&descSize=18" width="100%" alt="Banner Maxwell Oliveira" />
+<img src="assets/banner.png" alt="Maxwell Oliveira" width="1280" />
 
-  <h3>Transformo problemas reais em ferramentas práticas.</h3>
+**Desenvolvimento web · QA · Automação em Python · Dados**
 
-  <p>
-    <a href="https://cv-maxwell-oliveira.netlify.app/"><img src="https://img.shields.io/badge/Curr%C3%ADculo_Online-1c513c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Currículo Online" /></a>
-    <a href="mailto:maxwelldln1234@gmail.com"><img src="https://img.shields.io/badge/E--mail-0f2920?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
-    <img src="https://img.shields.io/badge/Manaus%20--%20AM-0f2920?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Manaus - AM" />
-    <img src="https://img.shields.io/badge/Dispon%C3%ADvel_para_projetos-1c513c?style=for-the-badge" alt="Disponível para projetos" />
-  </p>
-</div>
+Manaus, AM · Disponível para projetos · [Currículo online](https://cv-maxwell-oliveira.netlify.app/) · [Contato](mailto:maxwelldln1234@gmail.com)
 
----
+Desenvolvo sistemas web, automatizo tarefas com Python e trabalho com testes de software e análise de dados. No meu portfólio você encontra jogos online, sistemas para barbearias, um guia gastronômico colaborativo e ferramentas para Android.
 
-## 👨‍💻 Sobre mim
+## Projetos em destaque
 
-Atuo com **desenvolvimento web**, **automação em Python**, **QA** e **análise de dados**.
+### Prisma
 
-Inteligência Artificial e Ciência de Dados na Anhanguera, com previsão de início em janeiro de 2027.
+[![Captura da página inicial do Prisma com os jogos disponíveis](assets/prisma.png)](https://prisma-io.netlify.app/)
 
-Construo desde sistemas completos com **Firebase e Netlify** até automações locais e dashboards em **Power BI**. Gosto de projetos que saem do papel e resolvem a dor de quem usa: agendamento para barbearias, guias colaborativos, jogos online e ferramentas do dia a dia.
+Portal com 11 jogos de navegador, salas online persistentes e retomada pelo convite. Há modos locais e contra o computador, conforme o jogo.<br>
+JavaScript · Supabase · Netlify
 
-- 🌱 Sempre aprendendo: DAX, modelagem de dados e testes automatizados
-- 🎯 Foco: soluções simples, rápidas e fáceis de manter
+[Jogar Prisma](https://prisma-io.netlify.app/) · [Ver código](https://github.com/httpsmaxwell/Prisma-jogos-online)
 
----
+### CorteCerto
 
-## 🛠️ Tecnologias e Ferramentas
+[![Captura da página inicial do CorteCerto com o botão para preencher os dados da barbearia](assets/corte-certo.png)](https://corte-certo-manaus.netlify.app/)
 
-**Front-end**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+Recebe solicitações de criação de sites para barbearias, oferece acompanhamento por link privado e reúne os pedidos em um painel administrativo.<br>
+JavaScript · Firebase · Netlify Functions
 
-**Back-end e Cloud**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
+[Abrir CorteCerto](https://corte-certo-manaus.netlify.app/) · [Ver código](https://github.com/httpsmaxwell/corte-certo)
 
-**Automação e QA**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+### Outros projetos
 
-**Dados e Ferramentas**  
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+- **Barbearia Castellari** · Agendamento online, área do cliente e painel administrativo. [Site](https://castellari-barbearia.netlify.app/) · [Código](https://github.com/httpsmaxwell/Castellari-Barbearia)
+- **Mira Mana** · Guia colaborativo de avaliações gastronômicas em Manaus. [Site](https://mira-mana-manaus.netlify.app/) · [Código](https://github.com/httpsmaxwell/mira-mana-manaus)
+- **Glossário Botânico** · 236 verbetes do guia *Morfologia de Angiospermas*. [Site](https://guia-angiospermas.netlify.app/) · [Código](https://github.com/httpsmaxwell/Morfologia-de-Angiospermas-Glossario-do-guia-de-campo)
+- **ConectaDroid** · Espelhamento de Android por Wi-Fi com ADB, scrcpy e Zeroconf. [Código](https://github.com/httpsmaxwell/ConectaDroid)
+- **Reiniciador de Roteador** · Automação em Python e Selenium para roteadores ZTE/Claro. [Código](https://github.com/httpsmaxwell/reiniciador-instantaneo-de-roteador)
+- **Meu Primeiro Dashboard** · Painel de vendas com indicadores e mapa geográfico no Power BI. [Repositório](https://github.com/httpsmaxwell/Meu-Primeiro-Dashboard)
 
----
+## Tecnologias
 
-## 🚀 Projetos em Destaque
+**Web e infraestrutura** · HTML, CSS, JavaScript, Node.js, Firebase, Supabase e Netlify<br>
+**QA e automação** · Python, Selenium e Playwright<br>
+**Dados e ferramentas** · Power BI, SQL, Excel, Git e GitHub
 
-| Projeto | O que faz | Stack | Links |
-| --- | --- | --- | --- |
-| 🌐 **CorteCerto** | Captação, acompanhamento privado e gestão de sites para barbearias | `JS` `Firebase` `Netlify` | [Site](https://corte-certo-manaus.netlify.app/)<br>[Repo](https://github.com/httpsmaxwell/corte-certo) |
-| 🌐 **Barbearia Castellari** | Site com agendamento online, área do cliente e painel admin | `JS` `Firebase` `Playwright` | [Site](https://castellari-barbearia.netlify.app/)<br>[Repo](https://github.com/httpsmaxwell/Castellari-Barbearia) |
-| 🌐 **Mira Mana** | Guia colaborativo de avaliações gastronômicas em Manaus | `JS` `Firebase` `Cloudinary` | [Site](https://mira-mana-manaus.netlify.app/)<br>[Repo](https://github.com/httpsmaxwell/mira-mana-manaus) |
-| 🎮 **Prisma · Jogos Online** | 11 jogos de navegador com salas online persistentes e modos locais ou contra o computador, conforme o jogo | `JS` `Supabase` `Netlify` | [Site](https://prisma-io.netlify.app/)<br>[Repo](https://github.com/httpsmaxwell/Prisma-jogos-online) |
-| 🌿 **Glossário Botânico** | 236 verbetes interativos do guia *Morfologia de Angiospermas* | `HTML` `CSS` `JS` | [Site](https://guia-angiospermas.netlify.app/)<br>[Repo](https://github.com/httpsmaxwell/Morfologia-de-Angiospermas-Glossario-do-guia-de-campo) |
-| ⚙️ **ConectaDroid** | Espelhamento de Android via Wi-Fi com ADB, scrcpy e Zeroconf | `Python` `Tkinter` `ADB` | [Repo](https://github.com/httpsmaxwell/ConectaDroid) |
-| ⚙️ **Reiniciador de Roteador** | Automação headless para reiniciar roteadores ZTE/Claro | `Python` `Selenium` | [Repo](https://github.com/httpsmaxwell/reiniciador-instantaneo-de-roteador) |
-| 📊 **Meu Primeiro Dashboard** | Dashboard de vendas com mapa geográfico e indicadores | `Power BI` `Excel` | [Repo](https://github.com/httpsmaxwell/Meu-Primeiro-Dashboard) |
+## Estudos
 
-<sub>🌐 Web · 🎮 Jogos · 🌿 Conteúdo · ⚙️ Automação · 📊 Dados</sub>
+**Inteligência Artificial e Ciência de Dados · Anhanguera**<br>
+Início previsto para janeiro de 2027.
 
----
-
-## 📈 Atividade
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=httpsmaxwell&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-## 🤝 Vamos conversar?
-
-<p align="center">
-  <a href="mailto:maxwelldln1234@gmail.com"><img src="https://img.shields.io/badge/maxwelldln1234%40gmail.com-1c513c?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar e-mail" /></a>
-  <a href="https://cv-maxwell-oliveira.netlify.app/"><img src="https://img.shields.io/badge/Ver_curr%C3%ADculo-0f2920?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ver currículo" /></a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2920,100:1c513c&height=100&section=footer" width="100%" alt="" />
+Também estudo DAX, modelagem de dados e testes automatizados.
