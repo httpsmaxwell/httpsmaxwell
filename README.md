@@ -15,7 +15,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Bacharel em **Ciência da Computação**, atuo com **desenvolvimento web**, **automação em Python**, **QA** e **análise de dados**.
+Atuo com **desenvolvimento web**, **automação em Python**, **QA** e **análise de dados**.
 
 Construo desde sistemas completos com **Firebase e Netlify** até automações locais e dashboards em **Power BI**. Gosto de projetos que saem do papel e resolvem a dor de quem usa: agendamento para barbearias, guias colaborativos, jogos online e ferramentas do dia a dia.
 
@@ -57,7 +57,7 @@ Construo desde sistemas completos com **Firebase e Netlify** até automações l
 | 🌐 **CorteCerto** | Captação, acompanhamento privado e gestão de sites para barbearias | `JS` `Firebase` `Netlify` | [Site](https://corte-certo-manaus.netlify.app/)<br>[Repo](https://github.com/httpsmaxwell/corte-certo) |
 | 🌐 **Barbearia Castellari** | Site com agendamento online, área do cliente e painel admin | `JS` `Firebase` `Playwright` | [Site](https://castellari-barbearia.netlify.app/)<br>[Repo](https://github.com/httpsmaxwell/Castellari-Barbearia) |
 | 🌐 **Mira Mana** | Guia colaborativo de avaliações gastronômicas em Manaus | `JS` `Firebase` `Cloudinary` | [Site](https://mira-mana-manaus.netlify.app/)<br>[Repo](https://github.com/httpsmaxwell/mira-mana-manaus) |
-| 🎮 **Prisma · Jogos Online** | 6 jogos web com modo local, IA e partidas online P2P | `JS` `PeerJS` `Netlify` | [Site](https://prisma-io.netlify.app/)<br>[Repo](https://github.com/httpsmaxwell/Prisma-jogos-online) |
+| 🎮 **Prisma · Jogos Online** | 11 jogos de navegador com salas online persistentes e modos locais ou contra o computador, conforme o jogo | `JS` `Supabase` `Netlify` | [Site](https://prisma-io.netlify.app/)<br>[Repo](https://github.com/httpsmaxwell/Prisma-jogos-online) |
 | 🌿 **Glossário Botânico** | 236 verbetes interativos do guia *Morfologia de Angiospermas* | `HTML` `CSS` `JS` | [Site](https://guia-angiospermas.netlify.app/)<br>[Repo](https://github.com/httpsmaxwell/Morfologia-de-Angiospermas-Glossario-do-guia-de-campo) |
 | ⚙️ **ConectaDroid** | Espelhamento de Android via Wi-Fi com ADB, scrcpy e Zeroconf | `Python` `Tkinter` `ADB` | [Repo](https://github.com/httpsmaxwell/ConectaDroid) |
 | ⚙️ **Reiniciador de Roteador** | Automação headless para reiniciar roteadores ZTE/Claro | `Python` `Selenium` | [Repo](https://github.com/httpsmaxwell/reiniciador-instantaneo-de-roteador) |
