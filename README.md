@@ -17,6 +17,8 @@
 
 Atuo com **desenvolvimento web**, **automação em Python**, **QA** e **análise de dados**.
 
+Inteligência Artificial e Ciência de Dados na Anhanguera, com previsão de início em janeiro de 2027.
+
 Construo desde sistemas completos com **Firebase e Netlify** até automações locais e dashboards em **Power BI**. Gosto de projetos que saem do papel e resolvem a dor de quem usa: agendamento para barbearias, guias colaborativos, jogos online e ferramentas do dia a dia.
 
 - 🌱 Sempre aprendendo: DAX, modelagem de dados e testes automatizados
