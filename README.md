@@ -10,9 +10,9 @@ Desenvolvo sistemas web, automatizo tarefas com Python e trabalho com testes de 
 
 ### Prisma
 
-[![Captura da página inicial do Prisma com os jogos disponíveis](assets/prisma.png)](https://prisma-io.netlify.app/)
+[![Página inicial do Prisma com os 12 jogos, incluindo Traço (Gartic)](assets/prisma.png)](https://prisma-io.netlify.app/)
 
-Portal com 11 jogos de navegador, salas online persistentes e retomada pelo convite. Há modos locais e contra o computador, conforme o jogo.<br>
+Portal com 12 jogos de navegador, incluindo Traço (Gartic), em que os jogadores se revezam para desenhar e adivinhar. As salas online permitem retomar a partida pelo convite. Há modos locais e contra o computador, conforme o jogo.<br>
 JavaScript · Supabase · Netlify
 
 [Jogar Prisma](https://prisma-io.netlify.app/) · [Ver código](https://github.com/httpsmaxwell/Prisma-jogos-online)
@@ -26,9 +26,17 @@ JavaScript · Firebase · Netlify Functions
 
 [Abrir CorteCerto](https://corte-certo-manaus.netlify.app/) · [Ver código](https://github.com/httpsmaxwell/corte-certo)
 
+### Barbearia Castellari
+
+[![Página inicial da Barbearia Castellari com o Clube e os planos mensais em destaque](assets/castellari.png)](https://castellari-barbearia.netlify.app/)
+
+Site da barbearia com catálogo de serviços e planos mensais, agendamento online, área do cliente e painel administrativo.<br>
+JavaScript · Firebase · Playwright
+
+[Visitar Barbearia Castellari](https://castellari-barbearia.netlify.app/) · [Ver código](https://github.com/httpsmaxwell/Castellari-Barbearia)
+
 ### Outros projetos
 
-- **Barbearia Castellari** · Agendamento online, área do cliente e painel administrativo. [Site](https://castellari-barbearia.netlify.app/) · [Código](https://github.com/httpsmaxwell/Castellari-Barbearia)
 - **Mira Mana** · Guia colaborativo de avaliações gastronômicas em Manaus. [Site](https://mira-mana-manaus.netlify.app/) · [Código](https://github.com/httpsmaxwell/mira-mana-manaus)
 - **Glossário Botânico** · 236 verbetes do guia *Morfologia de Angiospermas*. [Site](https://guia-angiospermas.netlify.app/) · [Código](https://github.com/httpsmaxwell/Morfologia-de-Angiospermas-Glossario-do-guia-de-campo)
 - **ConectaDroid** · Espelhamento de Android por Wi-Fi com ADB, scrcpy e Zeroconf. [Código](https://github.com/httpsmaxwell/ConectaDroid)
