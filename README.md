@@ -12,7 +12,7 @@ Desenvolvo sistemas web, automatizo tarefas com Python e trabalho com testes de 
 
 [![Página inicial do Prisma com o catálogo de jogos](assets/prisma.png)](https://prisma-io.netlify.app/)
 
-Plataforma com 12 jogos de navegador. As salas online têm convite e retomada de partida. Também é possível jogar no mesmo aparelho ou contra o computador, conforme o jogo.<br>
+O Prisma reúne **12 jogos** que rodam direto no navegador, sem cadastro. Crie uma sala online, convide amigos por link e retome a partida se a conexão cair. Dependendo do jogo, também dá para jogar no mesmo aparelho ou contra o computador.<br>
 JavaScript · Supabase · Netlify
 
 [Jogar Prisma](https://prisma-io.netlify.app/) · [Ver código](https://github.com/httpsmaxwell/Prisma-jogos-online)
