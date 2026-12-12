@@ -10,9 +10,9 @@ Desenvolvo sistemas web, automatizo tarefas com Python e trabalho com testes de 
 
 ### Prisma
 
-[![Página inicial do Prisma com os 12 jogos, incluindo Traço (Gartic)](assets/prisma.png)](https://prisma-io.netlify.app/)
+[![Página inicial do Prisma com o catálogo de jogos](assets/prisma.png)](https://prisma-io.netlify.app/)
 
-Portal com 12 jogos de navegador, incluindo Traço (Gartic), em que os jogadores se revezam para desenhar e adivinhar. As salas online permitem retomar a partida pelo convite. Há modos locais e contra o computador, conforme o jogo.<br>
+Plataforma com 12 jogos de navegador. As salas online têm convite e retomada de partida. Também é possível jogar no mesmo aparelho ou contra o computador, conforme o jogo.<br>
 JavaScript · Supabase · Netlify
 
 [Jogar Prisma](https://prisma-io.netlify.app/) · [Ver código](https://github.com/httpsmaxwell/Prisma-jogos-online)
